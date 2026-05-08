@@ -1,0 +1,134 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f2f2f2;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* SEARCH */
+#search{
+  width:300px;
+  padding:10px;
+  margin:0 auto 20px;
+  display:block;
+  border-radius:5px;
+  border:1px solid gray;
+}
+
+/* CART COUNTER */
+.cart-counter{
+  text-align:right;
+  font-size:20px;
+  margin-bottom:20px;
+}
+
+/* PRODUCTS */
+.products{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  width:220px;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.card h2{
+  margin:10px 0;
+}
+
+.price{
+  color:green;
+  font-size:20px;
+  margin-bottom:10px;
+}
+
+button{
+  padding:10px 15px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.add-btn{
+  background:black;
+  color:white;
+}
+
+.add-btn:disabled{
+  background:gray;
+  cursor:not-allowed;
+}
+
+/* CART */
+.cart{
+  margin-top:40px;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #ddd;
+  padding:10px 0;
+}
+
+.cart-buttons button{
+  margin:0 3px;
+}
+
+.qty-btn{
+  background:orange;
+  color:white;
+}
+
+.remove-btn{
+  background:red;
+  color:white;
+}
+
+.clear-btn{
+  background:darkred;
+  color:white;
+  margin-top:15px;
+}
+
+.checkout-btn{
+  background:green;
+  color:white;
+  margin-top:15px;
+  margin-left:10px;
+}
+
+#empty{
+  color:gray;
+  margin-top:10px;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoes Store</title>
+
+  <link rel="stylesheet" href="/finalproject.css">
+</head>
+<body>
+
+  <h1>👟 Shoes Store</h1>
+
+  <!-- SEARCH -->
+  <input type="text" id="search" placeholder="Search shoes...">
+
+  <!-- CART COUNTER -->
+  <div class="cart-counter">
+    🛒 Cart Items: <span id="cartCount">0</span>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="products">
+
+    <!-- PRODUCT 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+
+      <h2>Nike Air</h2>
+      <p class="price">₱2500</p>
+
+      <button class="add-btn"
+      onclick="addToCart('Nike Air',2500,this)">
+      Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+
+      <h2>Adidas Run</h2>
+      <p class="price">₱3000</p>
+
+      <button class="add-btn"
+      onclick="addToCart('Adidas Run',3000,this)">
+      Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5">
+
+      <h2>Puma Sport</h2>
+      <p class="price">₱2800</p>
+
+      <button class="add-btn"
+      onclick="addToCart('Puma Sport',2800,this)">
+      Add to Cart
+      </button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111">
+
+      <h2>Jordan High</h2>
+      <p class="price">₱4500</p>
+
+      <button class="add-btn"
+      onclick="addToCart('Jordan High',4500,this)">
+      Add to Cart
+      </button>
+    </div>
+
+  </div>
+
+  <!-- CART -->
+  <div class="cart">
+    <h2>🛒 Shopping Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <p id="empty">Cart is empty.</p>
+
+    <h3>Total: ₱<span id="total">0</span></h3>
+
+    <button class="clear-btn" onclick="clearCart()">
+      Clear Cart
+    </button>
+
+    <button class="checkout-btn" onclick="checkout()">
+      Checkout
+    </button>
+  </div>
+
+  <script src="/finalproject.js"></script>
+
+</body>
+</html>
